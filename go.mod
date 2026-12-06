@@ -4,7 +4,7 @@ go 1.27.1
 
 require (
 	codeberg.org/gwenya/go-fanout v0.1.0
-	github.com/coreos/go-systemd/v22 v22.7.0
+	github.com/coreos/go-systemd/v22 v22.8.0
 	github.com/digitalocean/go-qemu v0.0.0-20250212194115-ee9b0668d242
 	github.com/godbus/dbus/v5 v5.2.4
 	github.com/google/uuid v1.6.0
